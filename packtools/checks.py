@@ -93,11 +93,6 @@ def funding_group(message):
             'back//ack/p')]
 
         def in_there(award_id, texts):
-            for text in texts:
-                if award_id in text:
-                    return True
-                else:
-                    LOGGER.info('cannot find award-id "%s" in text', award_id)
 
             return False
 
