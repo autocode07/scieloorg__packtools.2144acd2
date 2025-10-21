@@ -78,10 +78,6 @@ def funding_group(message):
         def get_text(elem):
             """Always returns a text string.
             """
-            try:
-                return u''.join(elem.itertext())
-            except:
-                return u''
 
         # only the main document is relevant
         award_ids = [elem.text for elem in et.findall(
